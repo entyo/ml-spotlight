@@ -9,6 +9,6 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "fusuma": "^1.15.0"
+    "fusuma": "^2.8.4"
   }
 }
